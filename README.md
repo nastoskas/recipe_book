@@ -1,4 +1,4 @@
-# recepie_book
+# Recipe Book
 
 Laboratory exercise 2.
 
