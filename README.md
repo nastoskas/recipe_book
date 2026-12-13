@@ -1,17 +1,17 @@
 # recepie_book
 
-A new Flutter recepie app.
+Laboratory exercise 2.
 
-## Getting Started
+## Screenshots
 
-This project is a starting point for a Flutter application.
+<img width="720" height="1477" alt="category_screen" src="https://github.com/user-attachments/assets/d8aab8de-8f00-4b28-a85f-6b75d88ceaf1" />
 
-A few resources to get you started if this is your first Flutter project:
+<img width="720" height="1486" alt="search" src="https://github.com/user-attachments/assets/ed9ea4e6-be17-486b-bc21-540a8131da54" />
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+<img width="720" height="1483" alt="category_meals" src="https://github.com/user-attachments/assets/be8d8150-867c-4b6c-9ee8-eeb3750ad819" />
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="720" height="1483" alt="recipe_of_the_day" src="https://github.com/user-attachments/assets/333e4fb6-c4c8-42df-b085-e2ed9fc477cd" />
+
+<img width="720" height="1475" alt="recipe_of_the_day1" src="https://github.com/user-attachments/assets/e4409650-7d4a-45a2-abc2-71c745b465b8" />
+
+<img width="720" height="1483" alt="recipe_wo_yt_link" src="https://github.com/user-attachments/assets/a6e25986-e913-4368-8eb5-df343d0c7d2e" />
